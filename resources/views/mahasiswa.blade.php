@@ -4,8 +4,16 @@
 <div class="container mt-4">
 <h1>Data Mahasiswa</h1> 
 
-<button type="button" class="btn btn-success">Tambah Mahasiswa</button>
 
+  <a href="/tambahmahasiswa" type="button" class="btn btn-success mt-4">Tambah Data+</a>
+ 
+@if (session('success'))
+
+  <div class="alert alert-success" role="alert">
+    {{ session('success') }}
+  </div>
+
+@endif
 <table class="table">
   <thead>
     <tr>
@@ -35,7 +43,8 @@
         <button class="btn btn-danger">Delete</button>
       </td>
     </tr>
-    <?php  $no++  ?>
+    
+    
      @endforeach
      
   </tbody>

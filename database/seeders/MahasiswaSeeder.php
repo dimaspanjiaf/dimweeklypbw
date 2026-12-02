@@ -19,6 +19,9 @@ class MahasiswaSeeder extends Seeder
                 'email' => 'dimas@example.com',
                 'nohp' => '081230489723',
                 'foto' => 'foto_dimas.jpg',
+                'created_at' => now(),
+                'updated_at' => now(),
+            
             ],
             [
                 'nama' => 'Khiara Putri',
@@ -27,6 +30,8 @@ class MahasiswaSeeder extends Seeder
                 'email' => 'khiara@example.com',
                 'nohp' => '08123456789',
                 'foto' => 'foto_khiara.jpg',
+                'created_at' => now(),
+                'updated_at' => now(),
             ],
         ]);
     }
