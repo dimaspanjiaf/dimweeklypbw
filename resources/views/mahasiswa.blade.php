@@ -39,8 +39,8 @@
       <td>{{ $data->nohp }}</td>    
       <td>{{ $data->foto }}</td>
       <td>
-        <button  class="btn btn-primary">Edit</button>
-        <button class="btn btn-danger">Delete</button>
+        <a href="/tampildata/{{ $data->id }}" type="button" class="btn btn-primary">Edit</a>
+        <a href="/deletedata/{{ $data->id }}" type="button" class="btn btn-danger" onclick="return confirm('Yakin ingin menghapus data ini?')">Delete</a>
       </td>
     </tr>
     

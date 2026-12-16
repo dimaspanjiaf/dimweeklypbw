@@ -35,8 +35,19 @@ Route::get('/profile', function () {
     ]);
 });
 
-Route::get('/datamahasiswa', [MahasiswaController::class, 'index'])->name('mahasiswa');    
+///retrieve
+Route::get('/datamahasiswa', [MahasiswaController::class, 'index'])->name('mahasiswa'); 
 
+///create
 Route::get('/tambahmahasiswa', [MahasiswaController::class, 'tambahmahasiswa'])->name('tambahmahasiswa');  
-
 Route::post('/insertmahasiswa', [MahasiswaController::class, 'insertmahasiswa'])->name('insertmahasiswa');  
+
+///update
+Route::get('/tampildata/{id}', [MahasiswaController::class, 'getmahasiswa'])->name('tampildata');
+Route::post('/editmahasiswa/{id}', [MahasiswaController::class, 'editmahasiswa'])->name('editmahasiswa');    
+
+///delete
+Route::get('/deletedata/{id}', [MahasiswaController::class, 'deletedata'])->name('deletedata');    
+
+
+
