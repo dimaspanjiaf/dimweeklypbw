@@ -37,15 +37,23 @@
                     </div>
 
                     <div class="mb-3">
-                        <label for="foto">Foto :</label>
-                        <input type="text" class="form-control" id="foto" name="foto" required value="{{ $data->foto }}">
+                          <label for="foto" class="form-label">
+                                    Foto
+                                </label>
+                                <input
+                                    type="file"
+                                    class="form-control"
+                                    id="foto"
+                                    name="foto"
+                                    accept="image/*" value="{{ $data->foto }}"
+                                >
                     </div>  
 
                     <button type="submit" class="btn btn-primary">Simpan</button>
                 </form>
 
                 <div class="text-center mt-3">
-                    <a href="/mahasiswa" class="btn btn-secondary">Kembali</a>
+                    <a href="/datamahasiswa" class="btn btn-secondary">Kembali</a>
                 </div>
             </div>
         </div>

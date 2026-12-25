@@ -37,8 +37,16 @@
                     </div>
 
                     <div class="mb-3">
-                        <label for="foto">Foto :</label>
-                        <input type="text" class="form-control" id="foto" name="foto" required>
+                            <label for="foto" class="form-label">
+                                        Foto
+                                    </label>
+                                    <input
+                                        type="file"
+                                        class="form-control"
+                                        id="foto"
+                                        name="foto"
+                                        accept="image/*"
+                                    >
                     </div>  
 
                     <button type="submit" class="btn btn-primary">Simpan</button>
